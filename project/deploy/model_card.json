@@ -1,0 +1,71 @@
+{
+  "nombre": "seoul-mantenimiento-intermedia-3",
+  "version": "3.0.0",
+  "fecha_documentacion": "2026-12-03",
+  "tarea": "regresion",
+  "familia": "Ridge",
+  "parametros": {
+    "model__alpha": 1000
+  },
+  "entradas_modelo": [
+    "Date",
+    "Hour",
+    "Holiday",
+    "lag_168",
+    "lag_336",
+    "previous_day_total"
+  ],
+  "entradas_usuario": [
+    "fecha",
+    "hora",
+    "festivo"
+  ],
+  "entrenamiento_hasta": "2018-09-30",
+  "momento_emision": "08:00 Asia/Seoul del día solicitado",
+  "modo": "simulacion_historica",
+  "uso_operativo_aprobado": false,
+  "fixed_start": 10,
+  "error_absoluto_p90_externo": 627.8863143381636,
+  "peor_grupo": "Festivo",
+  "metricas": {
+    "familia": "Ridge",
+    "parametros": {
+      "model__alpha": 1000
+    },
+    "MAE_CV": 311.2618077526904,
+    "MAE_anidado": 288.52116099446283,
+    "desviacion_anidada": 89.68748305015069,
+    "MAE_prueba": 265.33345866617753,
+    "MAE_anterior": 265.33345866617753,
+    "MAE_semanal": 342.3598535692496,
+    "mejora_MAE_pct": 22.498664519229862,
+    "reduccion_exposicion_pct": 0.5931678196972157,
+    "dias": 55,
+    "inicio_fijo": 10,
+    "exceso_oraculo": 73.63636363636364,
+    "error_p90": 627.8863143381636
+  },
+  "versiones": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "plotly": "6.9.0",
+    "joblib": "1.6.0",
+    "fastapi": "0.165.1",
+    "uvicorn": "0.55.0",
+    "streamlit": "1.68.0",
+    "httpx": "0.29.0",
+    "pyarrow": "26.0.1",
+    "python": "3.13.15"
+  },
+  "sha256_modelo": "37a2ff01eb737d34fd4903f46d9041f59949ead61dc80cd90bbdbe4deb14ea6d",
+  "sha256_lookup": "ec0726bb4bb7d4c7aee56f9fab59b752e13c7863c34ac0281d8ff3fd8aed68d7",
+  "sha256_csv": "373339b71a8935d69e9af0abf26a70744632119862eeb3919efb389a7b749c60",
+  "limites": [
+    "Un único año antiguo; no representa demanda insatisfecha.",
+    "Prueba ya observada en la intermedia 2; hace falta validación independiente.",
+    "No atribuir efectos causales ni ahorro económico.",
+    "No usar sin antecedentes completos o con cierres imprevistos."
+  ]
+}

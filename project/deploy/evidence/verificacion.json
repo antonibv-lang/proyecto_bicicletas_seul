@@ -1,0 +1,10 @@
+{
+  "solicitudes": 18,
+  "diferencia_maxima_lote_notebook": 2.2737367544323206e-13,
+  "diferencia_maxima_api_lote": 0.0,
+  "app_ventanas_iguales": true,
+  "app_fechas_comprobadas": 2,
+  "rechazos_comprobados": 9,
+  "cuerpo_excesivo_HTTP": 413,
+  "sin_configuracion_HTTP": 503
+}

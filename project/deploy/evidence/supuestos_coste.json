@@ -1,0 +1,21 @@
+{
+  "fecha_consulta": "2026-12-03",
+  "moneda": "USD",
+  "google_region": "europe-west1",
+  "azure_region_propuesta": "West Europe",
+  "solicitudes_mes_api_app_agregadas": 1000,
+  "segundos_facturables_promedio_interaccion": 60,
+  "cpu": 1,
+  "memoria_GiB": 1,
+  "concurrencia": 1,
+  "instancias_minimas": 0,
+  "ejecuciones_lote_mes": 30,
+  "segundos_lote": 60,
+  "api_app_google_calculadora_redondeado": 1.59,
+  "lote_google_derivado_tarifa": 0.036,
+  "total_computo_sin_franquicias": 1.6264,
+  "franquicias_disponibles_asumidas": false,
+  "reserva_piloto_incluyendo_auxiliares_no_cotizados": 5,
+  "exclusiones_subtotal": ["Registro de imágenes", "Almacenamiento", "Transferencia", "Programador", "Secretos", "Registros", "Impuestos", "Trabajo humano"],
+  "calculadora": "https://cloud.google.com/products/calculator/estimate-preview/CiQ1YzU3MzNkYi1lOTA1LTQ3ZGQtYThjYi04Yjk4NmU0OGU1NDMQAQ%3D%3D"
+}

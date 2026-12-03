@@ -1,0 +1,4 @@
+,estrategia,MAE_CV,segundos,configuraciones_evaluadas,etapas_por_fold,parámetros
+0,Rejilla,314.9065548107629,3.1346850419649854,6,720,"{'model__l2_regularization': 1, 'model__max_leaf_nodes': 31}"
+1,Aleatoria,311.27141741525384,2.816901542013511,6,720,"{'model__l2_regularization': np.float64(0.7655878069160849), 'model__max_leaf_nodes': 31}"
+2,Reducción sucesiva,311.6839692904031,4.048212290974334,8,720,"{'model__l2_regularization': np.float64(0.7655878069160849), 'model__max_leaf_nodes': 31, 'model__max_iter': 180}"

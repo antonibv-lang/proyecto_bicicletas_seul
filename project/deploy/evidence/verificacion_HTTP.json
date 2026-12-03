@@ -1,0 +1,6 @@
+{
+  "solicitudes": 18,
+  "estado_HTTP": 200,
+  "diferencia_maxima": 2.2737367544323206e-13,
+  "servidor": "uvicorn local real"
+}

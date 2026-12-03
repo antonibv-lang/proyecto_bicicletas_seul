@@ -1,0 +1,10 @@
+caso,estado_HTTP,respuesta
+Sin clave,401,Clave ausente o incorrecta.
+Hora fuera de franja,422,"Solicitud inválida: fecha AAAA-MM-DD existente, hora entera 9–17, festivo booleano y ningún campo adicional."
+Fecha inexistente,422,"Solicitud inválida: fecha AAAA-MM-DD existente, hora entera 9–17, festivo booleano y ningún campo adicional."
+Festivo incorrecto,422,"Solicitud inválida: fecha AAAA-MM-DD existente, hora entera 9–17, festivo booleano y ningún campo adicional."
+Fecha sin antecedentes,422,Fecha u hora sin histórico validado. Use el horario fijo y solicite una nueva carga.
+Clave incorrecta,401,Clave ausente o incorrecta.
+Fuga: objetivo adicional,422,"Solicitud inválida: fecha AAAA-MM-DD existente, hora entera 9–17, festivo booleano y ningún campo adicional."
+Hora fraccionaria,422,"Solicitud inválida: fecha AAAA-MM-DD existente, hora entera 9–17, festivo booleano y ningún campo adicional."
+Carga incompleta,422,Antecedentes incompletos o inválidos por cierre o falta de carga. Mantenga el horario fijo.

@@ -1,0 +1,18 @@
+{
+  "familia": "Ridge",
+  "parametros": {
+    "model__alpha": 1000
+  },
+  "MAE_CV": 311.2618077526904,
+  "MAE_anidado": 288.52116099446283,
+  "desviacion_anidada": 89.68748305015069,
+  "MAE_prueba": 265.33345866617753,
+  "MAE_anterior": 265.33345866617753,
+  "MAE_semanal": 342.3598535692496,
+  "mejora_MAE_pct": 22.498664519229862,
+  "reduccion_exposicion_pct": 0.5931678196972157,
+  "dias": 55,
+  "inicio_fijo": 10,
+  "exceso_oraculo": 73.63636363636364,
+  "error_p90": 627.8863143381636
+}

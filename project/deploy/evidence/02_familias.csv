@@ -1,0 +1,4 @@
+familia,MAE,desviación,error_estándar,parámetros
+Ridge,311.2618077526904,87.765828384147,50.67162464323777,{'model__alpha': 1000}
+Bosque,280.5416788695725,83.64678881020335,48.29349603641868,"{'model__max_depth': None, 'model__min_samples_leaf': 20}"
+Boosting,314.9065548107629,90.2648845419464,52.114455388663245,"{'model__l2_regularization': 1, 'model__max_leaf_nodes': 31}"
